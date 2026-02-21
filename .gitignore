@@ -1,0 +1,19 @@
+# Environment and secrets
+.venv/
+venv/
+config.env
+
+# PowerPoint files (test files)
+*.pptx
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# IDE
+.vscode/
+.idea/
+
+# Temp files
+*.tmp
